@@ -21,6 +21,15 @@ These instructions are to assist installing PostgreSQL and PostGIS to host a loc
 - Select Finish to leave Stack Builder
 - To launch the PostgreSQL gui, search for pgAdmin 4 in the Start menu
 
+### Connecting to local database
+- Open up pgAdmin
+- Select "Add New Server"
+- Under General, enter "localhost" in the Name field
+- Under Connection tab, enter "localhost" in Host name/address field
+- Enter the password created for postgres user in the Password field
+- Select save
+
+
 ### Loading GFW data
 (Have not done yet. If you do, please update this page with what you did)
 
