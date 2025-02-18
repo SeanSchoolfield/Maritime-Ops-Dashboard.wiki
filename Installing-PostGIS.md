@@ -29,9 +29,8 @@ These instructions are to assist installing PostgreSQL and PostGIS to host a loc
 - Enter the password created for postgres user in the Password field
 - Select save
 
-
-### Loading GFW data
-(Have not done yet. If you do, please update this page with what you did)
+### Importing data into DB
+// TODO. Have yet to organize things
 
 # Installing on macOS
 - Download from site: https://www.enterprisedb.com/downloads/postgres-postgresql-downloads
@@ -41,8 +40,8 @@ These instructions are to assist installing PostgreSQL and PostGIS to host a loc
 ### Installing PostGIS
 (Assuming guided install like windows, but I'm not sure what else might need to be done. If you know, please update this page.)
 
-### Importing GFW data
-(Assuming guided install like windows, but I'm not sure what else might need to be done. If you know, please update this page.)
+### Importing data into DB
+// TODO. Have yet to organize things
 
 # Installing on RHEL
 - Install repo
