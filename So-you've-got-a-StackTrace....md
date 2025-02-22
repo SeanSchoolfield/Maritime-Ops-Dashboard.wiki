@@ -1,5 +1,5 @@
 # Environment Errors
-## _pg import * Error
+## `_pg import * Error` When Using `pgdb`
 
 ### Windows
 Uninstall PostgreSQL, and reinstall it straight to the C drive `C:\PostgreSQL\<VER>`
