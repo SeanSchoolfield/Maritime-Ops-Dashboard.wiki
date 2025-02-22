@@ -3,10 +3,10 @@ These instructions are to assist installing PostgreSQL and PostGIS to host a loc
 # Installing PostgreSQL on Windows
 - Download from site: https://www.enterprisedb.com/downloads/postgres-postgresql-downloads
 - Follow installation wizard
-    - Things to note:
-        - Advised to select first 3 components on Select Components, since that gives you the server, pgAdmin GUI, Stack Builder to install additional tools (PostGIS). You can select cmdline tools as well if you want.
-        - You HAVE to provide the superuser password for postgres
-        - It'll most likely assign port 5432, but make sure to note it.
+    - Change installation location to 'C:\PostgreSQL\' if you plan on using PyGreSQL
+    - It is advised to select first 3 components on Select Components, since that gives you the server, pgAdmin GUI, Stack Builder to install additional tools (PostGIS). You can select cmdline tools as well if you want.
+    - You HAVE to provide the superuser password for postgres
+    - It'll most likely assign port 5432, but make sure to note it.
     - All others, just hit next
 
 ### Installing PostGIS extensions on Windows
