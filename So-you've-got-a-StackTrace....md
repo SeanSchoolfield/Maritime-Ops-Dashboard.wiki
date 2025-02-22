@@ -1,3 +1,16 @@
+# Database Errors
+
+## pg.InternalError `fe_sendauth` when running DBOperator.py
+
+### Windows
+It's likely the `db = connect()` is not receiving a password. Pass the username and passwd parameters in `__init__` to the `connect()` function
+
+### Linux
+It's likely you ARE sending over auth credentials to `db = connect()` in `__init__`. Remove those.
+
+### macOS
+¯\\\_(ツ)\_/¯
+
 # Environment Errors
 ## `_pg import * Error` When Using `pgdb`
 
