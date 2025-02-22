@@ -16,4 +16,4 @@ I didn't have to re-install Python, but some in the above thread said they had t
 Install `postgresql-devel`
 
 ### macOS
-¯\\_(ツ)_/¯
+¯\\\_(ツ)\_/¯
